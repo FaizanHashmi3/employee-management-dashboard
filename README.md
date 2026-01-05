@@ -95,7 +95,7 @@ employee-management-dashboard/
 1. Clone the repository:
 
 ```bash
-git clone <your-github-link>
+git clone https://github.com/FaizanHashmi3/employee-management-dashboard.git
 cd employee-management-dashboard
 ```
 
@@ -133,7 +133,8 @@ http://localhost:5173
 
 ## Screenshots / Demo
 
-*(Optional: Include screenshots or screen recording links if available)*
+![alt text](image.png)
+![alt text](image-1.png)
 
 * Login Page
 * Dashboard Overview

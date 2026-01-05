@@ -94,6 +94,7 @@ export default function EmployeeForm({
       saveEmployees(updated)
       setOpen(false)
       formik.resetForm();
+      setPreview('');
     }
   })
 
